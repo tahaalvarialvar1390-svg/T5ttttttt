@@ -1,0 +1,27 @@
+
+/* start styles .navbar */
+
+.hanberger-meno {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .hanberger-meno {
+        font-size: 2rem;
+        color: white;
+        margin: 5px 0;
+    }
+
+
+
+.acon-html, .acon-css, .acon-js, .acon-git {
+    display: none;
+}
+
+
+img {
+    width: 50px;
+}
